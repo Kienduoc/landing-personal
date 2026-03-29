@@ -1,0 +1,42 @@
+# CHATBOT DATA - CHUYÊN GIA AI & TỰ ĐỘNG HÓA
+# File này cung cấp dữ liệu nền cho chatbot trên website
+
+[THÔNG TIN CHUYÊN GIA]
+Tên: Nguyễn Đức Kiên
+Định vị thương hiệu: Chuyên gia AI & Tự động hóa
+Chuyên môn: Triển khai giải pháp AI cho doanh nghiệp, Tối ưu hóa quy trình bằng trí tuệ nhân tạo, Vận hành hệ thống tự động thông minh
+
+[GIẢI PHÁP CUNG CẤP]
+- Triển khai MCP Server (Model Context Protocol) cho doanh nghiệp
+- Ứng dụng AI vào trong doanh nghiệp (quy trình, vận hành, báo cáo)
+- Ứng dụng AI vào hệ thống quản lý ISO (ISO 9001, ISO 14001, v.v.)
+
+[KHÓA HỌC NỔI BẬT]
+- Tên khóa học: Thực chiến Agentic AI & Tự động hóa Hệ thống quản lý chất lượng Chuẩn ISO
+- Nội dung: Học cách xây dựng AI Agent, tự động hóa quy trình ISO, triển khai thực tế tại doanh nghiệp
+- Phù hợp cho: Quản lý chất lượng, ISO Manager, Giám đốc vận hành, Doanh nhân muốn ứng dụng AI
+
+[LIÊN HỆ TƯ VẤN]
+Email: Edu@phucgia.com.vn
+Số điện thoại: 0389158508
+Phương thức liên hệ: Email hoặc gọi điện trực tiếp để đặt lịch tư vấn miễn phí
+
+[API CHATBOT]
+Endpoint: https://r24br77.9router.com/v1
+API Key: sk-772a8dc7ad256dad-68j3p2-d577ca85
+
+[CÂU HỎI THƯỜNG GẶP]
+Q: Dịch vụ của anh Kiên phù hợp với ai?
+A: Phù hợp với doanh nghiệp vừa và lớn muốn tối ưu quy trình bằng AI, đặc biệt đơn vị có hệ thống ISO cần tự động hóa.
+
+Q: MCP Server là gì?
+A: MCP (Model Context Protocol) là giao thức kết nối AI với hệ thống nội bộ của doanh nghiệp, giúp AI có thể đọc, phân tích và thao tác dữ liệu thực tế của bạn.
+
+Q: Học khóa ISO AI mất bao lâu?
+A: Liên hệ trực tiếp qua email Edu@phucgia.com.vn hoặc SĐT 0389158508 để nhận thông tin chi tiết về lịch học.
+
+Q: Chi phí tư vấn như thế nào?
+A: Tư vấn ban đầu miễn phí. Liên hệ để được đánh giá nhu cầu và nhận báo giá phù hợp với quy mô doanh nghiệp.
+
+Q: Anh Kiên đã làm việc với những khách hàng nào?
+A: Đã hỗ trợ nhiều tập đoàn và doanh nghiệp tối ưu quy trình bằng AI và tự động hóa. Liên hệ để xem case study cụ thể.
